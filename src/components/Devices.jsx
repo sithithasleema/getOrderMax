@@ -4,7 +4,7 @@ const Devices = () => {
   return (
     <div className="grid items-center gap-10 lg:grid-cols-5">
       <div className="col-span-3">
-        <img src="/public/devices--1.png" alt="" />
+        <img src="devices--1.png" alt="" />
       </div>
 
       <div className="col-span-2">

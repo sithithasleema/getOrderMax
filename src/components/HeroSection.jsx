@@ -46,7 +46,7 @@ const HeroSection = () => {
       {/* Right -grid Illustration */}
       <div className="relative col-auto lg:col-span-3">
         <div>
-          <img src="/public/heropic.png" alt="" />
+          <img src="heropic.png" alt="" />
         </div>
       </div>
     </div>

@@ -31,7 +31,7 @@ export default function App() {
             <div className="flex items-center gap-2 ">
               <a href="#hero">
                 {" "}
-                <img src="/Order Max.png" alt="" width="200px" />
+                <img src="Order Max.png" alt="" width="200px" />
               </a>
             </div>
 
@@ -155,17 +155,17 @@ export default function App() {
 
               <div className="mt-8 flex flex-wrap items-center justify-center gap-10 text-slate-300">
                 <img
-                  src="/mcdonalds-png-logo.png"
+                  src="mcdonalds-png-logo.png"
                   alt="McDonalds"
                   className="h-12 w-auto opacity-80"
                 />
                 <img
-                  src="/starbucks-logo-png.png"
+                  src="starbucks-logo-png.png"
                   alt="Starbucks"
                   className="h-12 w-auto opacity-80"
                 />
                 <img
-                  src="/subway-photo-logo.png"
+                  src="subway-photo-logo.png"
                   alt="Subway"
                   className="h-12 w-auto opacity-80"
                 />
